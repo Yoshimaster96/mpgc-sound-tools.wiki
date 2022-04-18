@@ -1,4 +1,4 @@
-# Song List - Mario Party 7
+# Song List: Mario Party 7
 List of song IDs for Mario Party 7
 
 ## Sequences
