@@ -84,21 +84,21 @@ N/A (Mario Party 5 doesn't have any sequences)
 | 4A        | We're the Champs |
 | 4B        | How Far? |
 | 4C        | Chain Chomp Rage |
-| 4D        | Exciting Walk (with intro) |
-| 4E        | Everybody Party (with intro) |
-| 4F        | Rolling About (with intro) |
-| 50        | Nervous Tension (with intro) |
-| 51        | Move Happily (with intro) |
-| 52        | ??? |
-| 53        | Rolling About (with intro) |
-| 54        | Everybody Party (with intro) |
-| 55        | Rolling About (with intro) |
-| 56        | Serious Competition (with intro) |
+| 4D        | Exciting Walk (with intro, Berry Basket/Chomp Romp/Fish Sticks) |
+| 4E        | Everybody Party (with intro, Dinger Derby) |
+| 4F        | Rolling About (with intro, Defuse or Lose) |
+| 50        | Nervous Tension (with intro, Revolving Fire) |
+| 51        | Move Happily (with intro, Chimp Chase) |
+| 52        | Sign Attack (no intro) |
+| 53        | Rolling About (with intro, Flatiator) |
+| 54        | Everybody Party (with intro, Bill Blasters/Coin Cache/Ice Hockey/Panic Pinball) |
+| 55        | Rolling About (with intro, Later Skater) |
+| 56        | Serious Competition (with intro, Shock Absorbers/Whomp Maze) |
 | 57        | Bowser Laughs |
-| 58        | Rolling About (with intro) |
-| 59        | In Great Fear (with intro) |
+| 58        | Rolling About (with intro, Will Flower) |
+| 59        | In Great Fear (with intro, Big Top Drop) |
 | 5A        | (plays when DK punches Bowser)
-| 5B        | ??? |
+| 5B        | Battle Mini-Game (no intro) |
 | 5C        | (UNUSED, 1kHz sine wave) |
 | 5D        | (UNUSED, 1kHz sine wave) |
 | 5E        | (UNUSED, 1kHz sine wave) |
