@@ -1,4 +1,4 @@
-# Song List - Mario Party 5
+# Song List: Mario Party 5
 List of song IDs for Mario Party 5
 
 ## Sequences
