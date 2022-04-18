@@ -25,8 +25,8 @@ Description of the .pdt file format
 | 10     | 04   | Channel 1 (left) start |
 | 14     | 02   | Channel 1 (left) DSP coefficients index |
 | 16     | 02   | ??? (padding?) |
-| 18     | 04   | Channel 2 (left) start |
-| 1C     | 02   | Channel 2 (left) DSP coefficients index |
+| 18     | 04   | Channel 2 (right) start |
+| 1C     | 02   | Channel 2 (right) DSP coefficients index |
 | 1E     | 02   | ??? (padding?) |
 
 ## Stream DSP coefficients
