@@ -97,7 +97,7 @@ N/A (Mario Party 5 doesn't have any sequences)
 | 57        | Bowser Laughs |
 | 58        | Rolling About (with intro, Will Flower) |
 | 59        | In Great Fear (with intro, Big Top Drop) |
-| 5A        | (plays when DK punches Bowser)
+| 5A        | Please, DK (no intro) |
 | 5B        | Battle Mini-Game (no intro) |
 | 5C        | (UNUSED, 1kHz sine wave) |
 | 5D        | (UNUSED, 1kHz sine wave) |
